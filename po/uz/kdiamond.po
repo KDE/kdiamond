@@ -1,0 +1,202 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kdiamond\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:49+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: game-state.cpp:103
+#, kde-format
+msgid "Click the pause button again to resume the game."
+msgstr "Öyinni davom ettiriş uçun pauza tugmasini yana bosing."
+
+#: game-state.cpp:110
+#, kde-format
+msgctxt "Not meant like 'You have lost', more like 'Time is up'."
+msgid "Game over."
+msgstr "Öyin tugadi."
+
+#: infobar.cpp:18 infobar.cpp:50
+#, kde-format
+msgid "Possible moves: %1"
+msgstr "Mumkin bölgan yurişlar: %1"
+
+#: infobar.cpp:19 infobar.cpp:42
+#, kde-format
+msgid "Points: %1"
+msgstr "Ballar: %1"
+
+#: infobar.cpp:22 infobar.cpp:35
+#, kde-format
+msgid "Untimed game"
+msgstr "Vaqtsiz öyin"
+
+#: infobar.cpp:24 infobar.cpp:68
+#, kde-format
+msgid "Time left: %1"
+msgstr "Qolgan vaqt: %1"
+
+#: infobar.cpp:48
+#, kde-format
+msgctxt "Shown when the board is in motion."
+msgid "Possible moves: …"
+msgstr "Mumkin bölgan yurişlar: …"
+
+#. i18n: ectx: label, entry (Untimed), group (Preferences)
+#: kdiamond.kcfg:9
+#, kde-format
+msgid "Play an untimed game."
+msgstr "Vaqt çegarasiz öyin öynaş."
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: kdiamondui.rc:11
+#, kde-format
+msgid "Main Toolbar"
+msgstr "Asosiy asboblar paneli"
+
+#: main.cpp:46
+#, kde-format
+msgctxt "The application's name"
+msgid "KDiamond"
+msgstr "KDiamond"
+
+#: main.cpp:48
+#, kde-format
+msgid "KDiamond, a three-in-a-row game."
+msgstr "KDiamond — qatorda uçta öyini."
+
+#: main.cpp:49
+#, kde-format
+msgid "(C) 2008-2010 Stefan Majewsky and others"
+msgstr "(C) 2008-2010 Stefan Majewsky va boşqalar"
+
+#: main.cpp:52
+#, kde-format
+msgid "Stefan Majewsky"
+msgstr "Stefan Majewsky"
+
+#: main.cpp:52
+#, kde-format
+msgid "Original author and current maintainer"
+msgstr "Asl muallif va joriy taʼminotçi"
+
+#: main.cpp:53
+#, kde-format
+msgid "Paul Bunbury"
+msgstr "Paul Bunbury"
+
+#: main.cpp:53
+#, kde-format
+msgid "Gameplay refinement"
+msgstr "Öyin jarayonini takomillaştiriş"
+
+#: main.cpp:54
+#, kde-format
+msgid "Eugene Trounev"
+msgstr "Eugene Trounev"
+
+#: main.cpp:54
+#, kde-format
+msgid "Default theme"
+msgstr "Standart mavzu"
+
+#: main.cpp:55
+#, kde-format
+msgid "Felix Lemke"
+msgstr "Felix Lemke"
+
+#: main.cpp:55
+#, kde-format
+msgid "Classic theme"
+msgstr "Klassik mavzu"
+
+#: main.cpp:56
+#, kde-format
+msgid "Jeffrey Kelling"
+msgstr "Jeffrey Kelling"
+
+#: main.cpp:56
+#, kde-format
+msgid "Technical consultant"
+msgstr "Texnik maslahatçi"
+
+#: mainwindow.cpp:55
+#, kde-format
+msgctxt "@title:menu new game"
+msgid "&New"
+msgstr "&Yangi"
+
+#: mainwindow.cpp:56
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Timed Game"
+msgstr "Vaqtli öyin"
+
+#: mainwindow.cpp:57
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Untimed Game"
+msgstr "Vaqtsiz öyin"
+
+#: mainwindow.cpp:63
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Start a new game"
+msgstr "Yangi öyin boşlaş"
+
+#: mainwindow.cpp:64
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Starts a new game."
+msgstr "Yangi öyinni boşlaydi."
+
+#: mainwindow.cpp:147
+#, kde-format
+msgid "Untimed"
+msgstr "Vaqtsiz"
+
+#: mainwindow.cpp:147
+#, kde-format
+msgid "Timed"
+msgstr "Vaqtli"
+
+#: mainwindow.cpp:150 mainwindow.cpp:166
+#, kde-format
+msgid "Mode"
+msgstr "Rejim"
+
+#: view.cpp:21
+#, kde-format
+msgid ""
+"<h3>Rules of Game</h3><p>Your goal is to assemble lines of at least three "
+"similar diamonds. Click on two adjacent diamonds to swap them.</p><p>Earn "
+"extra points by building cascades, and extra seconds by assembling big lines "
+"or multiple lines at one time.</p>"
+msgstr ""
+"<h3>Öyin qoidalari</h3><p>Maqsadingiz — kamida uçta bir xil olmosdan iborat "
+"qatorlar yiğiş. Örnini almaştiriş uçun ikkita yonma-yon olmosni bosing.</"
+"p><p>Kaskadlar yasaş orqali qöşimça oçkolar, bir vaqtning özida katta yoki "
+"bir neçta qatorlar yiğiş orqali esa qöşimça soniyalar qölga kiriting.</p>"
