@@ -50,6 +50,7 @@
   <name xml:lang="sv">Kdiamant</name>
   <name xml:lang="tr">K Elmas</name>
   <name xml:lang="uk">KDiamond</name>
+  <name xml:lang="uz">KDiamond</name>
   <name xml:lang="zh-CN">KDiamond</name>
   <name xml:lang="zh-TW">KDiamond</name>
   <summary>KDiamond is a three-in-a-row game by KDE</summary>
@@ -95,6 +96,7 @@
   <summary xml:lang="tr">K Elmas, KDE tarafından yapılan bir sıralı üçlü oyunudur</summary>
   <summary xml:lang="ug">KDE دىكى KDiamond بىر-قۇردا-ئۈچ ئويۇنى</summary>
   <summary xml:lang="uk">KDiamond — гра у три-у-ряд від KDE</summary>
+  <summary xml:lang="uz">KDiamond — KDE tomonidan yaratilgan qatorda uçta öyini</summary>
   <summary xml:lang="zh-CN">KDiamond 是一款由 KDE 打造的连三成串游戏。</summary>
   <summary xml:lang="zh-TW">KDiamond 是一個 KDE 所做的寶石方塊遊戲</summary>
   <description>
@@ -142,6 +144,7 @@
     <p xml:lang="sv">Kdiamant är ett pusselspel för en spelare. Spelets mål är att bygga rader av tre liknande diamanter.</p>
     <p xml:lang="tr">K Elmas, tek kişilik bir yapboz oyunudur. Oyunun ereği, üç benzer elmastan oluşan diziler oluşturmaktır.</p>
     <p xml:lang="uk">KDiamond — гра-головоломка для одного гравця. Метою гри є побудова лінії з трьох однакових діамантів.</p>
+    <p xml:lang="uz">KDiamond — bir öyinçili boşqotirma öyini. Öyinning maqsadi — uçta bir xil olmosdan iborat qatorlar tuziş.</p>
     <p xml:lang="zh-CN">KDiamond 是一款单人解谜游戏，游戏目标是将各行排成三个相同钻石的一排。</p>
     <p xml:lang="zh-TW">KDiamond 是一個單人益智遊戲。遊戲的目標是將三個相似的寶石組合成線。</p>
   </description>
@@ -195,6 +198,7 @@
       <caption xml:lang="sv">Spela Kdiamant</caption>
       <caption xml:lang="tr">K Elmas Oynarken</caption>
       <caption xml:lang="uk">Гра у KDiamond</caption>
+      <caption xml:lang="uz">KDiamond öynaş</caption>
       <caption xml:lang="zh-CN">KDiamond 游戏界面</caption>
       <caption xml:lang="zh-TW">KDiamond 遊玩畫面</caption>
       <image>https://cdn.kde.org/screenshots/kdiamond/kdiamond.png</image>
