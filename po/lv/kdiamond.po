@@ -4,13 +4,14 @@
 #
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdiamond\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:49+0000\n"
-"PO-Revision-Date: 2024-08-27 12:26+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -33,7 +34,7 @@ msgstr "viesturs.zarins@mii.lu.lv, toms.trasuns@posteo.net"
 #: game-state.cpp:103
 #, kde-format
 msgid "Click the pause button again to resume the game."
-msgstr "Nospiediet vēlreiz peles pogu, lai turpinātu spēli."
+msgstr "Vēlreiz noklikšķiniet uz pauzes pogas, lai turpinātu spēli."
 
 #: game-state.cpp:110
 #, kde-format
@@ -77,7 +78,7 @@ msgstr "Spēlēt bez laika ierobežojuma."
 #: kdiamondui.rc:11
 #, kde-format
 msgid "Main Toolbar"
-msgstr "Galvenā rīkjosla "
+msgstr "Galvenā rīkjosla"
 
 #: main.cpp:46
 #, kde-format
@@ -88,7 +89,7 @@ msgstr "KDiamond"
 #: main.cpp:48
 #, kde-format
 msgid "KDiamond, a three-in-a-row game."
-msgstr "„KDiamond“ —trīs rindā spēle."
+msgstr "„KDiamond“ — trīs rindā spēle."
 
 #: main.cpp:49
 #, kde-format
@@ -103,7 +104,7 @@ msgstr "Stefan Majewsky"
 #: main.cpp:52
 #, kde-format
 msgid "Original author and current maintainer"
-msgstr "Sākotnējais autors un šobrīdējais uzturētājs"
+msgstr "Sākotnējais autors un pašreizējais uzturētājs"
 
 #: main.cpp:53
 #, kde-format
@@ -173,7 +174,7 @@ msgstr "Sākt jaunu spēli"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Starts a new game."
-msgstr "Sākt jaunu spēli."
+msgstr "Sāk jaunu spēli."
 
 #: mainwindow.cpp:147
 #, kde-format
